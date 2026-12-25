@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Upeksha Sandeepani 👋
 
-<!--
-**upeksha1650/upeksha1650** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Welcome to My GitHub Profile!
 
-Here are some ideas to get you started:
+I am an IT undergraduate at the Open University of Sri Lanka (OUSL).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am passionate about learning, personal growth, and exploring new opportunities.
+
+## 🎓 Education
+- BSc in Information Technology – OUSL
+- ICT NVQ Level 4 – VTA
+- G.C.E. Advanced Level – Technology Stream
+
+## 🌱 About Me
+- Interested in technology and innovation.
+- Always willing to learn new things.
+- Focused on improving my knowledge and skills.
+- Working towards my future career goals.
+
+## 🎯 My Goal
+To grow as a professional, gain new experiences, and build a successful career.
+
+---
+
+Thank you for visiting my profile! 
+
+
